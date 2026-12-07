@@ -1,0 +1,5 @@
+PySide6-Essentials==6.8.3
+segno==1.6.6
+zxing-cpp==2.3.0
+flet==1.0.1
+flet-web==1.0.1
